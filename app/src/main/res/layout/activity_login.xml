@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Logo -->
+        <ImageView
+            android:id="@+id/ivLogo"
+            style="@style/LoginLogo"
+            android:src="@drawable/ic_launcher_foreground" />
+
+        <!-- Email Input -->
+        <TextView
+            android:id="@+id/tvEmailLabel"
+            style="@style/InputLabel"
+            android:text="Email" />
+
+        <EditText
+            android:id="@+id/etEmail"
+            style="@style/InputField"
+            android:inputType="textEmailAddress"
+            android:hint="user@example.com" />
+
+        <TextView
+            android:id="@+id/tvEmailError"
+            style="@style/ErrorText"
+            android:visibility="gone" />
+
+        <!-- Password Input -->
+        <TextView
+            android:id="@+id/tvPasswordLabel"
+            style="@style/InputLabel"
+            android:text="Password"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/etPassword"
+            style="@style/InputField"
+            android:inputType="textPassword" />
+
+        <TextView
+            android:id="@+id/tvPasswordError"
+            style="@style/ErrorText"
+            android:visibility="gone" />
+
+        <!-- Login Button -->
+        <Button
+            android:id="@+id/btnLogin"
+            style="@style/PrimaryButton"
+            android:text="Register / Login"
+            android:layout_marginTop="24dp"
+            android:enabled="false" />
+
+        <!-- Social Login Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="32dp">
+
+            <Button
+                android:id="@+id/btnVk"
+                style="@style/SocialButton"
+                android:text="VK" />
+
+            <Button
+                android:id="@+id/btnGoogle"
+                style="@style/SocialButton"
+                android:text="Google"
+                android:layout_marginStart="16dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
