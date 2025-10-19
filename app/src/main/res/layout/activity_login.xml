@@ -1,83 +1,153 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/login_main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:id="@+id/main"
-    android:padding="16dp">
+    android:background="@color/background_dark">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical">
+        android:orientation="vertical"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginTop="52dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
 
-        <!-- Logo -->
-        <ImageView
-            android:id="@+id/ivLogo"
-            style="@style/LoginLogo"
-            android:src="@drawable/ic_launcher_foreground" />
-
-        <!-- Email Input -->
         <TextView
-            android:id="@+id/tvEmailLabel"
-            style="@style/InputLabel"
-            android:text="Email" />
+            style="@style/TitleText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string/login" />
 
-        <EditText
-            android:id="@+id/etEmail"
-            style="@style/InputField"
-            android:inputType="textEmailAddress"
-            android:hint="user@example.com" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:hint="@string/e_mail">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etEmail"
+                style="@style/InputText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:importantForAutofill="no"
+                android:inputType="textEmailAddress" />
+
+        </com.google.android.material.textfield.TextInputLayout>
 
         <TextView
             android:id="@+id/tvEmailError"
             style="@style/ErrorText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:paddingHorizontal="8dp"
+            android:text="@string/incorrect_email"
             android:visibility="gone" />
 
-        <!-- Password Input -->
-        <TextView
-            android:id="@+id/tvPasswordLabel"
-            style="@style/InputLabel"
-            android:text="Password"
-            android:layout_marginTop="16dp" />
 
-        <EditText
-            android:id="@+id/etPassword"
-            style="@style/InputField"
-            android:inputType="textPassword" />
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:hint="@string/enter_password">
+            <EditText
+                android:id="@+id/etPassword"
+                style="@style/InputText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:importantForAutofill="no"
+                android:inputType="textPassword" />
+        </com.google.android.material.textfield.TextInputLayout>
 
         <TextView
             android:id="@+id/tvPasswordError"
             style="@style/ErrorText"
-            android:visibility="gone" />
-
-        <!-- Login Button -->
-        <Button
-            android:id="@+id/btnLogin"
-            style="@style/PrimaryButton"
-            android:text="Register / Login"
-            android:layout_marginTop="24dp"
-            android:enabled="false" />
-
-        <!-- Social Login Buttons -->
-        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:layout_marginTop="32dp">
+            android:layout_marginTop="4dp"
+            android:paddingHorizontal="8dp"
+            android:text="@string/incorrect_password"
+            android:visibility="gone" />
 
-            <Button
+        <TextView
+            android:id="@+id/tvForgotPassword"
+            style="@style/LinkText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:layout_marginHorizontal="16dp"
+            android:text="@string/forgot_password" />
+
+        <Button
+            android:id="@+id/btnLogin"
+            style="@style/ButtonText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="36dp"
+            android:background="@drawable/button_bg_selector"
+            android:text="@string/enter" />
+
+        <TextView
+            style="@style/NormalText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:text="@string/or" />
+
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="24dp"
+            android:gravity="center">
+
+            <ImageView
                 android:id="@+id/btnVk"
-                style="@style/SocialButton"
-                android:text="VK" />
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginHorizontal="12dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/logo_vk"/>
 
-            <Button
+            <ImageView
                 android:id="@+id/btnGoogle"
-                style="@style/SocialButton"
-                android:text="Google"
-                android:layout_marginStart="16dp" />
-
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginHorizontal="12dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/logo_google"/>
         </LinearLayout>
-
     </LinearLayout>
 
-</ScrollView>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            style="@style/NormalText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/no_account"
+            android:layout_marginHorizontal="8dp"/>
+
+        <TextView
+            android:id="@+id/tvRegister"
+            style="@style/LinkText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/register"
+            android:layout_marginBottom="28dp"
+            android:layout_marginHorizontal="8dp"/>
+
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

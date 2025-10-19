@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/data_main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:padding="16dp">
@@ -10,48 +11,55 @@
         android:orientation="vertical"
         android:layout_gravity="center">
 
-        <!-- Progress Bar -->
         <ProgressBar
             android:id="@+id/progressBar"
             style="@style/ProgressBar"
             android:visibility="gone" />
 
-        <!-- User Data Container -->
         <LinearLayout
             android:id="@+id/llUserData"
-            style="@style/DataContainer"
             android:orientation="vertical"
-            android:visibility="gone">
+            android:visibility="gone"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent">
 
             <TextView
                 android:id="@+id/tvEmailTitle"
-                style="@style/DataTitle"
-                android:text="Email" />
+                android:text="Email"
+
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"/>
 
             <TextView
                 android:id="@+id/tvEmail"
-                style="@style/DataValue"
-                android:layout_marginBottom="16dp" />
+                android:layout_marginBottom="16dp"
+
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"/>
 
             <TextView
                 android:id="@+id/tvPasswordTitle"
-                style="@style/DataTitle"
-                android:text="Password" />
+                android:text="Password"
+
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"/>
 
             <TextView
                 android:id="@+id/tvPassword"
-                style="@style/DataValue" />
+
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"/>
 
         </LinearLayout>
 
-        <!-- Empty State -->
         <TextView
+
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
             android:id="@+id/tvEmptyState"
-            style="@style/EmptyStateText"
             android:text="No saved data"
             android:visibility="gone" />
 
-        <!-- Error State -->
         <LinearLayout
             android:id="@+id/llErrorState"
             android:layout_width="match_parent"
@@ -67,11 +75,12 @@
 
             <Button
                 android:id="@+id/btnRetry"
-                style="@style/PrimaryButton"
+
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
                 android:text="Retry" />
 
         </LinearLayout>
-
     </LinearLayout>
 
 </FrameLayout>

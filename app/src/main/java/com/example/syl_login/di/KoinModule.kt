@@ -5,8 +5,8 @@ import com.example.syl_login.data.AppDatabase
 import com.example.syl_login.data.UserDao
 import com.example.syl_login.data.UserRepositoryImpl
 import com.example.syl_login.domain.UserRepository
-import com.example.syl_login.presentation.DataViewModel
-import com.example.syl_login.presentation.LoginViewModel
+import com.example.syl_login.presentation.data.DataViewModel
+import com.example.syl_login.presentation.login.LoginViewModel
 import org.koin.android.ext.koin.androidContext
 import org.koin.core.module.dsl.viewModel
 import org.koin.dsl.module

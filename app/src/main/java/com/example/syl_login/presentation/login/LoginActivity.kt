@@ -1,4 +1,4 @@
-package com.example.syl_login
+package com.example.syl_login.presentation.login
 
 import android.content.Intent
 import android.os.Bundle
@@ -9,9 +9,10 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.widget.doAfterTextChanged
-import com.example.syl_login.presentation.LoginViewModel
-import org.koin.androidx.viewmodel.ext.android.viewModel
+import com.example.syl_login.presentation.data.DataActivity
+import com.example.syl_login.R
 import com.example.syl_login.databinding.ActivityLoginBinding
+import org.koin.androidx.viewmodel.ext.android.viewModel
 
 class LoginActivity : AppCompatActivity() {
 
@@ -24,9 +25,10 @@ class LoginActivity : AppCompatActivity() {
 
         enableEdgeToEdge()
         setContentView(binding.root)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.login_main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
+            //v.setPadding(0, 0, 0, 0)
             insets
         }
 
@@ -49,18 +51,14 @@ class LoginActivity : AppCompatActivity() {
 
         viewModel.isButtonEnabled.observe(this) { isEnabled ->
             binding.btnLogin.isEnabled = isEnabled
-            // Можно добавить изменение стиля кнопки в зависимости от состояния
-            binding.btnLogin.alpha = if (isEnabled) 1.0f else 0.5f
         }
 
         viewModel.emailError.observe(this) { errorMessage ->
             if (errorMessage != null) {
                 binding.tvEmailError.text = errorMessage
                 binding.tvEmailError.visibility = View.VISIBLE
-                binding.etEmail.setBackgroundResource(R.drawable.edit_text_error)
             } else {
                 binding.tvEmailError.visibility = View.GONE
-                binding.etEmail.setBackgroundResource(R.drawable.edit_text_normal)
             }
         }
 
@@ -68,10 +66,8 @@ class LoginActivity : AppCompatActivity() {
             if (errorMessage != null) {
                 binding.tvPasswordError.text = errorMessage
                 binding.tvPasswordError.visibility = View.VISIBLE
-                binding.etPassword.setBackgroundResource(R.drawable.edit_text_error)
             } else {
                 binding.tvPasswordError.visibility = View.GONE
-                binding.etPassword.setBackgroundResource(R.drawable.edit_text_normal)
             }
         }
 

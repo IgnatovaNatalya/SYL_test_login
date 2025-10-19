@@ -1,4 +1,4 @@
-package com.example.syl_login
+package com.example.syl_login.presentation.data
 
 import android.os.Bundle
 import android.view.View
@@ -6,9 +6,9 @@ import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.syl_login.R
 import com.example.syl_login.databinding.ActivityDataBinding
 import com.example.syl_login.domain.User
-import com.example.syl_login.presentation.DataViewModel
 import org.koin.androidx.viewmodel.ext.android.viewModel
 
 class DataActivity : AppCompatActivity() {
@@ -24,7 +24,7 @@ class DataActivity : AppCompatActivity() {
 
         enableEdgeToEdge()
         setContentView(binding.root)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.data_main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets

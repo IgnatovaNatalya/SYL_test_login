@@ -1,115 +1,50 @@
 <resources>
-    <!-- Base application theme -->
-    <style name="AppTheme" parent="Theme.MaterialComponents.Light.DarkActionBar">
-        <item name="colorPrimary">@color/primary_color</item>
-        <item name="colorPrimaryDark">@color/primary_dark</item>
-        <item name="colorAccent">@color/secondary_color</item>
-        <item name="android:windowBackground">@color/background</item>
+
+    <style name="TitleText">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="fontFamily">@font/roboto_semibold</item>
     </style>
+
+    <style name="NormalText">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="fontFamily">@font/roboto_regular</item>
+    </style>
+
+    <style name="LinkText">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/orange_accent</item>
+        <item name="fontFamily">@font/roboto_regular</item>
+    </style>
+
+    <style name="InputText">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/grey</item>
+        <item name="android:background">@drawable/edit_text_normal</item>
+    </style>
+
+    <style name="ButtonText">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/grey</item>
+        <item name="android:background">@drawable/edit_text_normal</item>
+    </style>
+
 
     <!-- Progress Bar -->
     <style name="ProgressBar">
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
         <item name="android:layout_gravity">center</item>
-        <item name="android:indeterminateTint">@color/primary_color</item>
+        <item name="android:indeterminateTint">@color/orange_accent</item>
     </style>
 
-    <!-- Login Logo -->
-    <style name="LoginLogo">
-        <item name="android:layout_width">120dp</item>
-        <item name="android:layout_height">120dp</item>
-        <item name="android:layout_gravity">center_horizontal</item>
-        <item name="android:layout_marginTop">60dp</item>
-        <item name="android:layout_marginBottom">40dp</item>
-        <item name="android:tint">@color/primary_color</item>
-    </style>
-
-    <!-- Input Label -->
-    <style name="InputLabel">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:textSize">14sp</item>
-        <item name="android:textColor">@color/black</item>
-        <item name="android:layout_marginBottom">8dp</item>
-    </style>
-
-    <!-- Input Field -->
-    <style name="InputField">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">48dp</item>
-        <item name="android:textSize">16sp</item>
-        <item name="android:textColor">@color/black</item>
-        <item name="android:paddingStart">16dp</item>
-        <item name="android:paddingEnd">16dp</item>
-        <item name="android:background">@drawable/edit_text_normal</item>
-    </style>
 
     <!-- Error Text -->
     <style name="ErrorText">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:textSize">12sp</item>
-        <item name="android:textColor">@color/error</item>
-        <item name="android:layout_marginTop">4dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textColor">@color/red</item>
     </style>
 
-    <!-- Primary Button -->
-    <style name="PrimaryButton">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">48dp</item>
-        <item name="android:textSize">16sp</item>
-        <item name="android:textColor">@color/white</item>
-        <item name="android:background">@drawable/button_primary</item>
-        <item name="android:stateListAnimator">@null</item>
-    </style>
 
-    <!-- Social Button -->
-    <style name="SocialButton">
-        <item name="android:layout_width">0dp</item>
-        <item name="android:layout_height">48dp</item>
-        <item name="android:layout_weight">1</item>
-        <item name="android:textSize">14sp</item>
-        <item name="android:textColor">@color/social_button_text</item>
-        <item name="android:background">@color/social_button_bg</item>
-        <item name="android:stateListAnimator">@null</item>
-    </style>
-
-    <!-- Data Container -->
-    <style name="DataContainer">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:padding">24dp</item>
-        <item name="android:background">@color/card_background</item>
-        <item name="android:elevation">4dp</item>
-        <item name="android:orientation">vertical</item>
-    </style>
-
-    <!-- Data Title -->
-    <style name="DataTitle">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:textSize">14sp</item>
-        <item name="android:textColor">@color/gray</item>
-        <item name="android:textStyle">bold</item>
-    </style>
-
-    <!-- Data Value -->
-    <style name="DataValue">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:textSize">16sp</item>
-        <item name="android:textColor">@color/black</item>
-        <item name="android:layout_marginBottom">16dp</item>
-    </style>
-
-    <!-- Empty State Text -->
-    <style name="EmptyStateText">
-        <item name="android:layout_width">match_parent</item>
-        <item name="android:layout_height">wrap_content</item>
-        <item name="android:textSize">18sp</item>
-        <item name="android:textColor">@color/gray</item>
-        <item name="android:gravity">center</item>
-        <item name="android:textStyle">italic</item>
-    </style>
 </resources>

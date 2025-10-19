@@ -14,10 +14,10 @@
         android:theme="@style/Theme.Syl_login"
         tools:targetApi="31">
         <activity
-            android:name=".DataActivity"
+            android:name=".presentation.data.DataActivity"
             android:exported="false" />
         <activity
-            android:name=".LoginActivity"
+            android:name=".presentation.login.LoginActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

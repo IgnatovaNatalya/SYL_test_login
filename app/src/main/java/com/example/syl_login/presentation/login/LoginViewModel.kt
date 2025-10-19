@@ -1,4 +1,4 @@
-package com.example.syl_login.presentation
+package com.example.syl_login.presentation.login
 
 import androidx.lifecycle.LiveData
 import androidx.lifecycle.MutableLiveData
