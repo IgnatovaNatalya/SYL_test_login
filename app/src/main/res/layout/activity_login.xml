@@ -23,14 +23,13 @@
             android:gravity="center"
             android:text="@string/login" />
 
-
         <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilEmail"
             style="@style/TextInputLayoutStyle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
             android:hint="@string/e_mail"
-            app:boxStrokeColor="@color/box_stroke_color"
             app:cursorColor="@color/white">
 
             <EditText
@@ -40,7 +39,7 @@
                 android:layout_height="wrap_content"
                 android:importantForAutofill="no"
                 android:inputType="textEmailAddress"
-                tools:ignore="LabelFor" />
+                tools:ignore="LabelFor"/>
 
         </com.google.android.material.textfield.TextInputLayout>
 
@@ -56,13 +55,16 @@
 
 
         <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilPassword"
             style="@style/TextInputLayoutStyle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
             android:hint="@string/enter_password"
             app:boxStrokeColor="@color/box_stroke_color"
-            app:cursorColor="@color/white">
+            app:cursorColor="@color/white"
+            app:passwordToggleEnabled="true"
+            app:passwordToggleTint="@color/toggle_passw_visibility_color">
 
             <EditText
                 android:id="@+id/etPassword"
@@ -95,15 +97,17 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnLogin"
+
             style="@style/ButtonText"
             android:layout_width="match_parent"
             android:layout_height="52dp"
             android:layout_marginTop="36dp"
             android:backgroundTint="@color/button_bg_color"
+            android:textColor="@color/button_text_color"
             android:enabled="false"
+            android:padding="0dp"
             android:text="@string/enter"
-            app:cornerRadius="8dp"
-            android:padding="0dp" />
+            app:cornerRadius="8dp" />
 
         <TextView
             style="@style/NormalText"

@@ -2,8 +2,10 @@
 <resources>
 
     <color name="background_dark">#1B1410</color>
+    <color name="keyboard_grey">#292623</color>
     <color name="grey">#7C7C7C</color>
     <color name="dark_grey">#504D4C</color>
+    <color name="light_grey">#CACACA</color>
     <color name="white">#FAFAFA</color>
     <color name="orange_accent">#FF8C44</color>
     <color name="red">#FF4444</color>

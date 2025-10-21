@@ -41,7 +41,4 @@ class DataViewModel(
         }
     }
 
-    fun retry() {
-        loadUserData()
-    }
 }

@@ -30,7 +30,6 @@ class DataActivity : AppCompatActivity() {
             insets
         }
 
-
         setupObservers()
 
     }
@@ -46,10 +45,7 @@ class DataActivity : AppCompatActivity() {
 
         viewModel.loadingState.observe(this) { isLoading ->
             binding.progressBar.visibility = if (isLoading) View.VISIBLE else View.GONE
-            if (isLoading) {
-                binding.llUserData.visibility = View.GONE
-                binding.tvEmptyState.visibility = View.GONE
-            }
+
         }
 
         viewModel.errorState.observe(this) { errorMessage ->
@@ -61,7 +57,6 @@ class DataActivity : AppCompatActivity() {
 
     private fun showUserData(user: User) {
         binding.llUserData.visibility = View.VISIBLE
-        binding.tvEmptyState.visibility = View.GONE
         binding.tvErrorState.visibility = View.GONE
 
         binding.tvEmail.text = user.email
@@ -70,13 +65,11 @@ class DataActivity : AppCompatActivity() {
 
     private fun showEmptyState() {
         binding.llUserData.visibility = View.GONE
-        binding.tvEmptyState.visibility = View.VISIBLE
         binding.tvErrorState.visibility = View.GONE
     }
 
     private fun showErrorState(errorMessage: String) {
         binding.llUserData.visibility = View.GONE
-        binding.tvEmptyState.visibility = View.GONE
         binding.tvErrorState.visibility = View.VISIBLE
         binding.tvErrorState.text = errorMessage
     }

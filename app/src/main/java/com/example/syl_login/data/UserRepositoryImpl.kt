@@ -29,21 +29,4 @@ class UserRepositoryImpl(
         }
     }
 
-    override suspend fun clearAllUsers() {
-        try {
-            userDao.clearAllUsers()
-        } catch (e: Exception) {
-            throw UserRepositoryException("Failed to clear users: ${e.message}", e)
-        }
-    }
-
-    override suspend fun getAllUsers(): List<User> {
-        return try {
-            // Если нужно получить всех пользователей
-            // userDao.getAllUsers().map { it.toDomain() }
-            emptyList() // Заглушка, т.к. в ТЗ требуется только последний пользователь
-        } catch (e: Exception) {
-            throw UserRepositoryException("Failed to get all users: ${e.message}", e)
-        }
-    }
 }

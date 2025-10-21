@@ -22,20 +22,12 @@ class LoginViewModel(
     private val _emailError = MutableLiveData<String?>()
     private val _passwordError = MutableLiveData<String?>()
 
-    val emailState: LiveData<String> get() = _emailState
-    val passwordState: LiveData<String> get() = _passwordState
-    val isButtonEnabled: LiveData<Boolean> get() = _isButtonEnabled
-    val navigationEvent: LiveData<Unit> get() = _navigationEvent
-    val emailError: LiveData<String?> get() = _emailError
-    val passwordError: LiveData<String?> get() = _passwordError
-
-    init {
-        _emailState.value = ""
-        _passwordState.value = ""
-        _isButtonEnabled.value = false
-        _emailError.value = null
-        _passwordError.value = null
-    }
+    val emailState: LiveData<String> = _emailState
+    val passwordState: LiveData<String> = _passwordState
+    val isButtonEnabled: LiveData<Boolean> = _isButtonEnabled
+    val navigationEvent: LiveData<Unit> = _navigationEvent
+    val emailError: LiveData<String?> = _emailError
+    val passwordError: LiveData<String?> = _passwordError
 
     fun onEmailChanged(email: String) {
         _emailState.value = email

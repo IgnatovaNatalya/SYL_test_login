@@ -10,4 +10,7 @@
     <string name="or">или</string>
     <string name="no_account">Нет аккаунта?</string>
     <string name="register">Зарегистрируйтесь</string>
+    <string name="last_data">Последние сохраненные данные</string>
+    <string name="password">Пароль</string>
+    <string name="no_data">Нет сохранённых данных</string>
 </resources>
